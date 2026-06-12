@@ -27,7 +27,7 @@ public class NotificacionController {
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> eliminar(@PathVariable String id) {
+    public ResponseEntity<Void> eliminar(@PathVariable Long id) {
         notificacionService.eliminarNotificacion(id);
         return ResponseEntity.noContent().build();
     }
